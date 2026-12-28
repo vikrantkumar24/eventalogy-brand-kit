@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Eventalogy International — Invoice / Quotation Template</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #EAE7E1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; color: #18181B; }
+  .toolbar { max-width: 794px; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; }
+  .toolbar button { background: #070709; color: #FFD700; border: 1px solid #D4AF37; border-radius: 8px; padding: 9px 16px; font-weight: 700; cursor: pointer; font-size: 13px; }
+  .sheet { width: 794px; min-height: 1123px; margin: 14px auto 40px; background: #FFFFFF; border-top: 8px solid #B8860B; border-bottom: 8px solid #070709; padding: 44px 48px 40px; display: flex; flex-direction: column; box-shadow: 0 18px 40px rgba(0,0,0,0.12); }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1.5px solid #E5DECF; padding-bottom: 22px; }
+  .top img { height: 54px; }
+  .doc-title { text-align: right; }
+  .doc-title h1 { margin: 0; font-size: 28px; letter-spacing: 2px; color: #996515; }
+  .doc-title p { margin: 4px 0 0; font-size: 12px; color: #52525B; }
+  .meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 26px; font-size: 13px; line-height: 1.6; }
+  .meta-box h3 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; color: #996515; }
+  [contenteditable="true"]:focus { outline: 1px dashed #D4AF37; background: #FFFDF7; }
+  table { width: 100%; border-collapse: collapse; margin-top: 32px; font-size: 13px; }
+  th { background: #070709; color: #FFD700; text-align: left; padding: 11px 12px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+  th.num, td.num { text-align: right; width: 110px; }
+  td { padding: 12px; border-bottom: 1px solid #E5DECF; }
+  .totals { margin-top: 18px; margin-left: auto; width: 290px; font-size: 13px; }
+  .totals div { display: flex; justify-content: space-between; padding: 6px 0; }
+  .totals .grand { border-top: 2px solid #D4AF37; margin-top: 6px; padding-top: 10px; font-size: 16px; font-weight: 800; color: #070709; }
+  .notes { margin-top: 36px; padding: 16px; background: #FAF8F5; border-left: 3px solid #D4AF37; font-size: 12px; color: #52525B; line-height: 1.6; }
+  footer { margin-top: auto; padding-top: 18px; border-top: 1.5px solid #D4AF37; font-size: 11px; color: #78716C; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #FFFFFF; }
+    .toolbar { display: none; }
+    .sheet { margin: 0; box-shadow: none; width: 210mm; min-height: 297mm; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <button onclick="recalc()">Recalculate Totals</button>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+  <div class="sheet">
+    <div class="top">
+      <div>
+        <img src="../01-logos/full-lockups/logo-full-royal-gold.png" alt="Eventalogy" />
+      </div>
+      <div class="doc-title">
+        <h1 contenteditable="true">TAX INVOICE</h1>
+        <p contenteditable="true"><strong>No:</strong> EVL/2026-27/001<br/><strong>Date:</strong> 29 Dec 2026<br/><strong>Due:</strong> Upon receipt</p>
+      </div>
+    </div>
+
+    <div class="meta-grid">
+      <div class="meta-box">
+        <h3>From</h3>
+        <div contenteditable="true">
+          <strong>Eventalogy International Pvt Ltd</strong><br/>
+          CIN: U56210CT2026PTC021046<br/>
+          GSTIN: <em>[Add GSTIN]</em><br/>
+          Raipur, Chhattisgarh, India<br/>
+          hello@eventalogy.com · eventalogy.com
+        </div>
+      </div>
+      <div class="meta-box">
+        <h3>Bill To</h3>
+        <div contenteditable="true">
+          <strong>Client / Company Name</strong><br/>
+          Street Address, City, State, PIN<br/>
+          GSTIN: <em>[Optional]</em><br/>
+          client@email.com
+        </div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th class="num">SAC</th>
+          <th class="num">Qty</th>
+          <th class="num">Rate (₹)</th>
+          <th class="num">Amount (₹)</th>
+        </tr>
+      </thead>
+      <tbody id="rows">
+        <tr>
+          <td contenteditable="true">Event Planning &amp; 3D Layout Production</td>
+          <td class="num" contenteditable="true">998596</td>
+          <td class="num qty" contenteditable="true">1</td>
+          <td class="num rate" contenteditable="true">25000</td>
+          <td class="num amt">25,000.00</td>
+        </tr>
+        <tr>
+          <td contenteditable="true">Verified Vendor Coordination &amp; On-site Ops</td>
+          <td class="num" contenteditable="true">998596</td>
+          <td class="num qty" contenteditable="true">1</td>
+          <td class="num rate" contenteditable="true">15000</td>
+          <td class="num amt">15,000.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="totals">
+      <div><span>Subtotal</span><strong id="sub">₹40,000.00</strong></div>
+      <div><span>GST (18%)</span><strong id="gst">₹7,200.00</strong></div>
+      <div class="grand"><span>Total Payable</span><strong id="tot">₹47,200.00</strong></div>
+    </div>
+
+    <div class="notes" contenteditable="true">
+      <strong>Payment &amp; Terms:</strong><br/>
+      Bank / UPI / Razorpay Escrow link: <em>[Insert payment instructions]</em><br/>
+      Change the document heading to <strong>QUOTATION</strong> to reuse this sheet for client proposals. All figures are editable — click <em>Recalculate Totals</em> before printing to PDF.
+    </div>
+
+    <footer>
+      <span><strong>Eventalogy International Pvt Ltd</strong> · CIN: U56210CT2026PTC021046</span>
+      <span>https://eventalogy.com</span>
+    </footer>
+  </div>
+<script>
+function fmt(n) { return '₹' + n.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+function recalc() {
+  let sub = 0;
+  document.querySelectorAll('#rows tr').forEach(tr => {
+    const q = parseFloat(tr.querySelector('.qty').innerText.replace(/[^0-9.-]/g, '')) || 0;
+    const r = parseFloat(tr.querySelector('.rate').innerText.replace(/[^0-9.-]/g, '')) || 0;
+    const a = q * r;
+    sub += a;
+    tr.querySelector('.amt').innerText = a.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  });
+  const gst = sub * 0.18;
+  document.getElementById('sub').innerText = fmt(sub);
+  document.getElementById('gst').innerText = fmt(gst);
+  document.getElementById('tot').innerText = fmt(sub + gst);
+}
+recalc();
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "brand": "Eventalogy International",
+  "legalName": "Eventalogy International Pvt Ltd",
+  "cin": "U56210CT2026PTC021046",
+  "website": "https://eventalogy.com",
+  "typography": {
+    "heading": "Sora",
+    "body": "Outfit"
+  },
+  "colors": {
+    "websiteLight": {
+      "background": "#FAF8F5",
+      "foreground": "#18181B",
+      "goldDeep": "#78350F",
+      "goldCta": "#996515",
+      "goldMid": "#B8860B",
+      "goldHover": "#C59B27",
+      "goldAccent": "#D4AF37",
+      "champagneTint": "#FBF3DE",
+      "border": "#E5DECF"
+    },
+    "studioDark": {
+      "background": "#070709",
+      "surface": "#141416",
+      "surfaceElevated": "#1F1F22",
+      "surfaceHighlight": "#27272A",
+      "primaryGold": "#FFD700",
+      "champagne": "#FFF0A8",
+      "textPrimary": "#F9FAFB",
+      "textSecondary": "#9CA3AF",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#FF4C4C",
+      "info": "#60A5FA"
+    }
+  },
+  "logos": {
+    "full": "01-logos/eventalogy-logo.png",
+    "icon": "01-logos/logo.png",
+    "wordmark": "01-logos/wordmark.png"
+  }
+}
