@@ -28,3 +28,4 @@ Complete, production-ready brand identity pack for **Eventalogy International Pv
 | `06-partner-and-store-kit/` | **Verified Eventalogy Partner** trust pills & circular seal, **Play Store feature graphics (`1024×500`)** for User, Partner & Studio apps |
 | `07-event-signage-and-print/` | Step-and-repeat media wall (`2400×1600`), roll-up standee (`85×200 cm` ratio), CR80 crew ID badge, `PRINT_AND_VECTOR_SPECS.md` (CMYK/foil/bleed) |
 | `08-press-and-copy-kit/` | `PRESS_AND_COPY_KIT.md` (approved bios, tagline, PR boilerplate, legal & co-branding rules) |
+| `09-user-brand-experience/` | **User-facing brand-value & trust assets:** The Eventalogy Promise card, Old Way vs. Eventalogy comparison, 5-step journey infographic, 7-point event-day checklist, viral milestone Story template, digital Save-the-Date, vendor `"Book Us on Eventalogy"` WhatsApp card, Host & Planner welcome pass |
