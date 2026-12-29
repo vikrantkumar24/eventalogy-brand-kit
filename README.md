@@ -1,12 +1,11 @@
 # Eventalogy International — Official Brand Kit
 
-![Eventalogy International Brass Monolith](09-signature-brand-art/01-hero-brass-monolith.jpg)
+![Eventalogy International](04-social-media-kit/og-share-card-1200x630.png)
 
 Complete, production-ready brand identity pack for **Eventalogy International Pvt Ltd** (`CIN: U56210CT2026PTC021046` · [eventalogy.com](https://eventalogy.com)).
 
-## Live Portal & Download
-- **Live Brand Portal (Vercel):** https://eventalogy-brand-kit.vercel.app
-- **[Download Complete Brand Kit ZIP](Eventalogy-International-Brand-Kit.zip)**
+## Download
+- **[Download Complete Brand Kit ZIP (14.8 MB)](Eventalogy-International-Brand-Kit.zip)**
 - **Interactive Browser Portal:** `index.html` (or `BRAND_KIT_PREVIEW.html`)
 
 ## Canva Brand Folder
@@ -29,4 +28,3 @@ Complete, production-ready brand identity pack for **Eventalogy International Pv
 | `06-partner-and-store-kit/` | **Verified Eventalogy Partner** trust pills & circular seal, **Play Store feature graphics (`1024×500`)** for User, Partner & Studio apps |
 | `07-event-signage-and-print/` | Step-and-repeat media wall (`2400×1600`), roll-up standee (`85×200 cm` ratio), CR80 crew ID badge, `PRINT_AND_VECTOR_SPECS.md` (CMYK/foil/bleed) |
 | `08-press-and-copy-kit/` | `PRESS_AND_COPY_KIT.md` (approved bios, tagline, PR boilerplate, legal & co-branding rules) |
-| `09-signature-brand-art/` | **Signature Art Direction (zero AI-gradient clichés):** antique brass monolith sculpture, CNC-machined obsidian emblem, ivory cotton letterpress macro, heritage palace courtyard twilight, espresso-bronze wax seal, sandstone-brass jaali relief, architect materiality moodboard, physical merch showcase + 3 handcrafted vector SVGs (Arch Crest, VIP Ticket Pass, Stepwell Pattern) |
