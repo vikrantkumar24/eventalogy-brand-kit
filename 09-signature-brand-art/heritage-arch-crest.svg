@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Eventalogy Architectural Crest">
+  <rect width="800" height="1000" fill="#FAF8F5"/>
+  <!-- Outer Swiss editorial border -->
+  <rect x="34" y="34" width="732" height="932" fill="none" stroke="#18181B" stroke-width="1.5"/>
+  <rect x="44" y="44" width="712" height="912" fill="none" stroke="#996515" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- Heritage scalloped architectural arch (minimalist hairline geometry) -->
+  <path d="M 180 720 L 180 390 C 180 260, 290 190, 400 138 C 510 190, 620 260, 620 390 L 620 720 Z" fill="none" stroke="#18181B" stroke-width="1.8"/>
+  <path d="M 204 720 L 204 398 C 204 282, 304 218, 400 172 C 496 218, 596 282, 596 398 L 596 720 Z" fill="none" stroke="#996515" stroke-width="1.1"/>
+  <!-- Inner vertical architectural flutes -->
+  <line x1="254" y1="680" x2="254" y2="720" stroke="#18181B" stroke-width="1"/>
+  <line x1="327" y1="680" x2="327" y2="720" stroke="#18181B" stroke-width="1"/>
+  <line x1="400" y1="680" x2="400" y2="720" stroke="#18181B" stroke-width="1"/>
+  <line x1="473" y1="680" x2="473" y2="720" stroke="#18181B" stroke-width="1"/>
+  <line x1="546" y1="680" x2="546" y2="720" stroke="#18181B" stroke-width="1"/>
+
+  <!-- Pure vector origami folded hexagonal E monogram -->
+  <g transform="translate(310, 298)">
+    <polygon points="90,0 180,52 135,78 45,26" fill="#78350F"/>
+    <polygon points="0,52 90,0 90,52 45,78" fill="#996515"/>
+    <polygon points="0,52 45,78 45,148 0,122" fill="#B8860B"/>
+    <polygon points="45,148 90,122 90,174 0,122" fill="#D4AF37"/>
+    <polygon points="0,192 90,140 90,192 45,218" fill="#996515"/>
+    <polygon points="0,192 45,218 45,288 0,262" fill="#B8860B"/>
+    <polygon points="0,262 90,314 180,262 180,210 90,262 45,236" fill="#D4AF37"/>
+    <polygon points="90,262 180,210 180,262 90,314" fill="#B8860B"/>
+  </g>
+
+  <!-- Corner registration hairlines -->
+  <g stroke="#996515" stroke-width="1.2">
+    <line x1="80" y1="96" x2="108" y2="96"/><line x1="94" y1="82" x2="94" y2="110"/>
+    <line x1="692" y1="96" x2="720" y2="96"/><line x1="706" y1="82" x2="706" y2="110"/>
+  </g>
+
+  <!-- Editorial serif typography -->
+  <text x="400" y="96" text-anchor="middle" fill="#996515" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="5">EST. MMXXVI · INDIA</text>
+  <line x1="160" y1="762" x2="640" y2="762" stroke="#18181B" stroke-width="1.2"/>
+  <text x="400" y="828" text-anchor="middle" fill="#18181B" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="400" letter-spacing="10">EVENTALOGY</text>
+  <text x="400" y="866" text-anchor="middle" fill="#78350F" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" letter-spacing="2.2">Every detail, engineered with quiet permanence.</text>
+  <text x="400" y="922" text-anchor="middle" fill="#52525B" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3.2">EVENTALOGY.COM · RAIPUR</text>
+</svg>
